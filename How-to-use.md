@@ -49,7 +49,6 @@ Fill out this form if you wish to place a Buy Offer for a textbook.
 Fill out this form if you wish to place a Sell Offer for a textbook. Note that the form looks the same as the Buy Offer form.
 
 ## Matches
-
-
+When you get a Match notification, it means that someone has either made a Sell Offer that matches your Buy Offer, or made a Buy Offer that matches your Sell Offer.  If someone made a Buy Offer on a book you are selling that is a match, you have the option to Accept or Decline.
 
 
