@@ -7,6 +7,7 @@ This app is for use by ICS students at UH Manoa only. If you would like to use t
 
 # Using the app
 ## Home Page
+Users that are not logged in cannot use any of the features of the Textbook Mania app.  You will, however, be able to see an About section and a preview of the app.
 
 ## Logged in Home Page
 Once logged in, you will be able to access a number of tabs.
