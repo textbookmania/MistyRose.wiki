@@ -5,7 +5,8 @@
 [Install Meteor](https://www.meteor.com/install).
 
 # Step 2
-Clone this project (Textbook Exchange - Misty Rose).
+Clone this project (Textbook Exchange - Misty Rose). You can do this by putting 
+`git clone https://github.com/textbookmania/MistyRose.git` in the directory you'd like to build the app in.
 
 # Step 3
 In the app directory of the project, invoke Meteor using
