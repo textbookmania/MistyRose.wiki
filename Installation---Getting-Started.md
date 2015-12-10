@@ -8,8 +8,8 @@
 Clone this project (Textbook Exchange - Misty Rose).
 
 # Step 3
-Invoke Meteor using
+In the app directory of the project, invoke Meteor using
 `meteor --settings ../config/settings.development.json`
 
 # Step 4
-Follow the directions. Your app should be running on the browser at `localhost:3000`.
+Navigate to `localhost:3000`. The app should be up and running.
