@@ -34,7 +34,7 @@ You can view all offers that have been accepted in this tab.
 View, buy, or sell textbooks from this tab.
 ### Viewing Textbooks
 When you view the textbooks listing, you will see *all textbooks that can be sold or purchased*.  However, please note that these textbooks may not necessarily be *available* for purchase.
-![](https://github.com/textbookmania/MistyRose/blob/master/app/public/WikiPhotos/Textbooks_Home.png)
+![](https://github.com/textbookmania/MistyRose/blob/master/app/public/updated_wiki/textbooks_view.png)
 
 The following information is provided for all books:
 * Title
